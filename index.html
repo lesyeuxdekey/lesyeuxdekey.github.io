@@ -1,22 +1,120 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f3eee3" />
-    <meta name="description" content="The personal portfolio of Keylin, a junior software developer in Madrid interested in backend development, databases and thoughtful technology." />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="les yeux de key — Keylin's portfolio" />
-    <meta property="og:description" content="Curious by nature. Building with purpose. Explore Keylin's projects, experience and toolbox." />
-    <meta property="og:url" content="https://lesyeuxdekey.github.io/" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Caveat:wght@500;600&display=swap" rel="stylesheet" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>les yeux de key — Keylin's portfolio</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f3eee3" />
+  <meta name="description" content="The personal portfolio of Keylin, a junior software developer in Madrid interested in backend development, databases and thoughtful technology." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="les yeux de key — Keylin's portfolio" />
+  <meta property="og:description" content="Curious by nature. Building with purpose. Explore Keylin's projects, experience and toolbox." />
+  <meta property="og:url" content="https://lesyeuxdekey.github.io/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Caveat:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="/public/favicon.svg" />
+  <link rel="stylesheet" href="/src/styles.css" />
+  <title>les yeux de key — Keylin's portfolio</title>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="les yeux de key, home"><span class="wordmark-flower">✿</span> les yeux de key<span class="wordmark-dot">.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#toolbox">Toolbox</a><a href="#beyond">Beyond code</a><a class="nav-contact" href="#contact">Say hello <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow"><span class="status-dot"></span> Junior Software Developer <span class="eyebrow-divider">/</span> Madrid, Spain</p>
+        <h1>Hello, I'm <span class="name-highlight">Keylin<span class="name-star">✳</span></span><span class="period">.</span></h1>
+        <p class="hero-statement">Curious by nature.<br /><em>Building with purpose.</em></p>
+        <p class="hero-description">I enjoy turning ideas into thoughtful digital experiences — learning, experimenting and finding joy in the details along the way.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#projects">Explore my work <span aria-hidden="true">→</span></a><a class="text-link" href="#contact">Let's connect <span aria-hidden="true">↗</span></a></div>
+        <p class="hand-note hero-note">currently growing, always learning <span>↘</span></p>
+      </div>
+      <div class="hero-art" aria-label="Portrait of Keylin with illustrated botanical decorations">
+        <div class="portrait-orbit orbit-one"></div><div class="portrait-orbit orbit-two"></div>
+        <div class="portrait-frame"><img src="/public/images/keylin-portrait.webp" alt="Keylin smiling, wearing a floral dress and gold jewellery" /><span class="portrait-label">a little hello from Madrid</span></div>
+        <svg class="leaf-doodle hero-leaf" viewBox="0 0 116 150" fill="none" aria-hidden="true"><path d="M55 139C58 105 53 73 33 32M54 111C25 111 13 95 14 75C35 73 53 86 54 111ZM54 111C54 86 67 70 91 68C93 90 77 107 54 111ZM43 83C20 69 17 51 27 34C47 45 53 65 43 83Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg class="sparkle hero-sparkle" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2C22 13 27 18 38 20C27 22 22 27 20 38C18 27 13 22 2 20C13 18 18 13 20 2Z" fill="currentColor"/></svg>
+        <span class="floating-heart">♡</span><div class="hero-sticker"><span>✿</span><small>nice to<br />meet you!</small></div>
+      </div>
+      <a class="scroll-cue" href="#about"><span class="scroll-line"></span> Scroll to explore</a>
+    </section>
+
+    <section class="section-wrap about-section" id="about">
+      <div class="section-heading"><div><p class="eyebrow">01 / A little introduction</p><h2>A bit about me<span class="heading-flower">✿</span></h2></div><p class="section-note">A curious mind with a soft spot for well-built things.</p></div>
+      <div class="about-grid">
+        <div class="about-lead"><p class="big-copy">I'm a developer in progress, an enthusiastic problem-solver and a firm believer that <em>curiosity is a pretty good compass.</em></p><svg class="leaf-doodle about-leaf" viewBox="0 0 116 150" fill="none" aria-hidden="true"><path d="M55 139C58 105 53 73 33 32M54 111C25 111 13 95 14 75C35 73 53 86 54 111ZM54 111C54 86 67 70 91 68C93 90 77 107 54 111ZM43 83C20 69 17 51 27 34C47 45 53 65 43 83Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <div class="about-body"><p>I'm currently studying Multiplatform App Development (DAM) in Madrid, building a solid foundation in software development and exploring how technology can solve practical problems.</p><p>I'm especially drawn to backend development, databases and the logic behind applications. I like understanding how things work, asking questions and making small improvements that add up.</p><p>My path also includes hands-on web development experience, independent learning and plenty of curiosity about what comes next.</p><div class="about-facts"><div><span class="fact-number">01</span><span>Stay curious</span></div><div><span class="fact-number">02</span><span>Build with care</span></div><div><span class="fact-number">03</span><span>Keep growing</span></div></div></div>
+      </div>
+    </section>
+
+    <section class="experience-section" id="experience"><div class="section-wrap">
+      <div class="section-heading"><div><p class="eyebrow">02 / The path so far</p><h2>Experience &amp; learning</h2></div><p class="section-note">Every experience is another way to learn something new.</p></div>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-marker">✳</div><div class="timeline-meta"><span>Professional experience</span><span>Madrid, Spain</span></div><div class="timeline-content"><h3>Web Development Intern</h3><p class="company-name">Iconstudio Madrid</p><p>Worked on building and maintaining websites, adapting layouts, implementing features and fixing issues across WordPress projects.</p><div class="tag-list"><span>HTML &amp; CSS</span><span>JavaScript</span><span>PHP</span><span>WordPress</span><span>Elementor</span><span>Trello</span></div><p class="timeline-footnote">A mix of independent tasks, teamwork and practical problem-solving.</p></div></article>
+        <article class="timeline-item"><div class="timeline-marker">✿</div><div class="timeline-meta"><span>Education</span><span>Currently studying</span></div><div class="timeline-content"><h3>Multiplatform App Development (DAM)</h3><p class="company-name">Vocational training · Madrid</p><p>Developing foundations in programming, software design, databases and application development while building projects to put concepts into practice.</p><div class="tag-list"><span>Java</span><span>Databases</span><span>Application development</span><span>Software fundamentals</span></div></div></article>
+        <article class="timeline-item"><div class="timeline-marker">↗</div><div class="timeline-meta"><span>Ongoing practice</span><span>Since 2023</span></div><div class="timeline-content"><h3>Independent technical learning</h3><p>Complementing formal studies with structured courses, technical exercises and personal projects — with a focus on understanding concepts rather than simply collecting tools.</p></div></article>
+      </div>
+    </div></section>
+
+    <section class="section-wrap projects-section" id="projects">
+      <div class="section-heading"><div><p class="eyebrow">03 / Things I've been making</p><h2>Selected projects</h2></div><p class="section-note">A small collection — with more ideas in the garden.</p></div>
+      <article class="project-card">
+        <div class="project-visual"><div class="project-preview"><div class="preview-window-bar"><span></span><span></span><span></span><small>cerca madrid / preview</small></div><div class="preview-content"><div class="preview-topline"><strong>Find support nearby</strong><span>⌖ Madrid</span></div><div class="preview-subtitle">What are you looking for today?</div><div class="preview-chips"><span>Food</span><span>Shelter</span><span>Showers</span><span>Clothing</span></div><div class="preview-result"><span class="preview-icon">♡</span><span><b>Community kitchen</b><small>Opening hours · sample entry</small></span><i>↗</i></div><div class="preview-result"><span class="preview-icon preview-icon-olive">⌂</span><span><b>Support centre</b><small>Next opening · sample entry</small></span><i>↗</i></div><div class="preview-disclaimer">Illustrative interface · fictional demo data</div></div></div><span class="project-visual-note hand-note">a work in progress ↗</span></div>
+        <div class="project-info"><div class="project-overline"><span>Featured project / 01</span><span class="project-status"><i></i> In progress</span></div><h3>Cerca Madrid</h3><p class="project-subtitle">A more approachable way to explore local support resources.</p><p>A web app concept for browsing food, shelter, shower and clothing resources in Madrid. The project explores opening-hours logic, filtering and accessible interface design.</p><div class="tag-list project-tags"><span>Java</span><span>Spring Boot</span><span>React</span><span>H2</span><span>JUnit</span></div><div class="project-actions"><a class="button button-dark" href="https://github.com/lesyeuxdekey/madrid-help" target="_blank" rel="noreferrer">View on GitHub <span>↗</span></a><a class="text-link" href="https://github.com/lesyeuxdekey/madrid-help#readme" target="_blank" rel="noreferrer">Read the README <span>→</span></a></div><p class="project-disclaimer">Portfolio note: the current dataset contains fictional test entries. This prototype is not a source of real-world assistance information.</p></div>
+      </article>
+      <div class="project-collection-heading"><p class="eyebrow">02–03 / More things I've made</p><p class="project-collection-note">Different ideas, same curiosity.</p></div>
+      <div class="project-grid-secondary">
+        <article class="project-small-card"><div class="project-small-visual wecare-visual"><div class="mini-browser-bar"><span></span><span></span><span></span><small>wecare / connection made easier</small></div><div class="wecare-preview-content"><div class="wecare-preview-heading"><span>Find your match</span><b>♡</b></div><div class="wecare-people"><div class="wecare-person"><span class="person-avatar family-avatar">F</span><small>Families</small></div><span class="people-connector">↔</span><div class="wecare-person"><span class="person-avatar nanny-avatar">N</span><small>Nannies</small></div></div><div class="wecare-booking"><span class="booking-symbol">✳</span><span><b>Booking request</b><small>Profiles · Search · Connect</small></span><i>↗</i></div></div><span class="small-visual-caption">a little help, a little connection</span></div><div class="project-small-info"><div class="project-overline"><span>02 / Web application</span><span class="project-status"><i></i> Project</span></div><h3>WeCare</h3><p class="project-subtitle">Bringing families and nannies closer.</p><p>A web application designed to connect families with nannies through individual profiles, city-based searches and booking requests.</p><div class="tag-list project-tags"><span>Java 17</span><span>Spring Boot</span><span>Spring Security</span><span>Thymeleaf</span><span>JPA</span><span>H2</span></div><div class="project-actions"><a class="text-link" href="https://github.com/lesyeuxdekey/WeCareApp2024" target="_blank" rel="noreferrer">Explore repository <span>↗</span></a></div></div></article>
+        <article class="project-small-card"><div class="project-small-visual trivia-visual"><div class="trivia-paper"><div class="trivia-topline"><span>THE CHAMBER</span><span>TRIVIA / DATA MODEL</span></div><div class="trivia-emblem">✳</div><p class="trivia-kicker">A question is just the beginning</p><div class="trivia-data-row"><span>01</span><b>Question</b><small>options · answer · difficulty</small></div><div class="trivia-data-row"><span>02</span><b>Category</b><small>topics · question groups</small></div><div class="trivia-data-row"><span>03</span><b>Quiz session</b><small>score · result · progress</small></div></div><span class="small-visual-caption">curiosity, one question at a time</span></div><div class="project-small-info"><div class="project-overline"><span>03 / Quiz game backend</span><span class="project-status"><i></i> In progress</span></div><h3>Chamber of Trivia</h3><p class="project-subtitle">A little world built around questions.</p><p>A backend project for managing trivia categories, questions, answer options and quiz sessions with score tracking. The game is still in development.</p><div class="tag-list project-tags"><span>Java 25</span><span>Spring Boot</span><span>Spring Data JPA</span><span>H2</span><span>Validation</span></div><div class="project-actions"><a class="text-link" href="https://github.com/lesyeuxdekey/chamberoftrivia" target="_blank" rel="noreferrer">Explore repository <span>↗</span></a></div></div></article>
+      </div>
+      <div class="more-projects"><span class="more-projects-icon">✳</span><p>More projects will find their place here as I keep learning and building.</p><span class="more-projects-line"></span></div>
+    </section>
+
+    <section class="toolbox-section" id="toolbox"><div class="section-wrap">
+      <div class="section-heading"><div><p class="eyebrow">04 / In my toolbox</p><h2>Skills &amp; technologies</h2></div><p class="section-note">Tools are part of the process — curiosity does the heavy lifting.</p></div>
+      <div class="toolbox-grid">
+        <article class="toolbox-card"><span class="toolbox-index">01 /</span><h3>Development</h3><p>Tools and languages I have worked with</p><div class="tool-list"><span>Java</span><span>JavaScript</span><span>PHP</span><span>HTML</span><span>CSS</span><span>React</span><span>Spring Boot</span></div></article>
+        <article class="toolbox-card"><span class="toolbox-index">02 /</span><h3>Data &amp; persistence</h3><p>Working knowledge and practice</p><div class="tool-list"><span>SQL</span><span>H2</span><span>JPA</span></div></article>
+        <article class="toolbox-card"><span class="toolbox-index">03 /</span><h3>Tools &amp; workflow</h3><p>Building, testing and collaborating</p><div class="tool-list"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Eclipse</span><span>NetBeans</span><span>Trello</span><span>WordPress</span></div></article>
+      </div>
+      <div class="learning-note"><span class="learning-flower">✳</span><div><p class="eyebrow">Currently exploring</p><p>Python <span>·</span> NoSQL databases <span>·</span> Kotlin &amp; Android <span>·</span> Backend architecture</p></div></div>
+    </div></section>
+
+    <section class="section-wrap beyond-section" id="beyond">
+      <div class="section-heading"><div><p class="eyebrow">05 / Outside the screen</p><h2>Beyond the code</h2></div><p class="section-note">Because a good idea can grow anywhere.</p></div>
+      <div class="beyond-intro"><p>I'm happiest when I'm learning, making or noticing something new. These little worlds keep me inspired — and often find their way into how I approach creative work.</p><span class="hand-note">the human bits matter, too ♡</span></div>
+      <div class="interest-grid"><article class="interest-card"><span class="interest-icon">✿</span><h3>Botany &amp; herbalism</h3><p>Plants, herbs and the little details of nature.</p></article><article class="interest-card"><span class="interest-icon">☕</span><h3>Tea rituals</h3><p>A warm cup, a notebook and time to think.</p></article><article class="interest-card"><span class="interest-icon">✳</span><h3>Making things</h3><p>Crochet, crafts and learning by hand.</p></article><article class="interest-card"><span class="interest-icon">♫</span><h3>Music &amp; art</h3><p>Indie sounds, visual ideas and creative rabbit holes.</p></article></div>
+      <div class="language-strip"><span class="eyebrow">Languages</span><p><b>Spanish</b> Native <i>✳</i> <b>English</b> Advanced (C1) <i>✳</i> <b>French</b> Intermediate</p></div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="contact-inner section-wrap">
+      <p class="eyebrow">06 / Your turn</p><h2>Have something<br /><em>good growing?</em></h2>
+      <p class="contact-copy">I'm open to internship opportunities, thoughtful collaborations and conversations about building useful things.</p>
+      <a class="button button-light" href="mailto:keylinjaimes13@gmail.com">Let's talk <span>↗</span></a>
+      <div class="contact-links"><a href="https://github.com/lesyeuxdekey" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a href="https://www.linkedin.com/in/keylinjaimes/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a href="mailto:keylinjaimes13@gmail.com">Email <span>↗</span></a></div>
+      <svg class="sparkle contact-sparkle-one" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2C22 13 27 18 38 20C27 22 22 27 20 38C18 27 13 22 2 20C13 18 18 13 20 2Z" fill="currentColor"/></svg><svg class="sparkle contact-sparkle-two" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2C22 13 27 18 38 20C27 22 22 27 20 38C18 27 13 22 2 20C13 18 18 13 20 2Z" fill="currentColor"/></svg>
+      <svg class="leaf-doodle contact-leaf" viewBox="0 0 116 150" fill="none" aria-hidden="true"><path d="M55 139C58 105 53 73 33 32M54 111C25 111 13 95 14 75C35 73 53 86 54 111ZM54 111C54 86 67 70 91 68C93 90 77 107 54 111ZM43 83C20 69 17 51 27 34C47 45 53 65 43 83Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </div></section>
+  </main>
+  <footer class="site-footer section-wrap"><a class="footer-wordmark" href="#home">les yeux de key <span>✿</span></a><p>Made with curiosity, care &amp; a little bit of code.</p><a href="#home" class="back-top">Back to top ↑</a><small>© <span id="year"></span> Keylin. All rights reserved.</small></footer>
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.main-nav');
+    menuButton.addEventListener('click', () => {
+      const open = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!open));
+      nav.classList.toggle('is-open', !open);
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      menuButton.setAttribute('aria-expanded', 'false');
+      nav.classList.remove('is-open');
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
 </html>
